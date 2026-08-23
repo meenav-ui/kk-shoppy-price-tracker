@@ -1,0 +1,14 @@
+[
+  {
+    "product_title": "Papaya - பப்பாளி 1kg",
+    "price": {
+      "value": 70,
+      "currency": "INR",
+      "symbol": "₹"
+    },
+    "stock_availability": "InStock",
+    "input": {
+      "url": "https://shop.kkshoppy.com/product-detail/papaya-fruit-kk-shoppy"
+    }
+  }
+]
